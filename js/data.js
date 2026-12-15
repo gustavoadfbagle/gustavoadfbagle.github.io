@@ -42,10 +42,10 @@ const EXPERIENCIAS = [
     ],
     projetos: [
       { nome: "CControle Web", descricao: "Sistema de gestão empresarial para controle financeiro, estoque, vendas e processos administrativos." },
-      { nome: "Muriaé Delivery", descricao: "Plataforma para gerenciamento de pedidos e delivery." },
+      { nome: "DeliveryOK", descricao: "Plataforma para gerenciamento de pedidos e delivery." },
       { nome: "AllTickets", descricao: "Gerenciamento e venda de ingressos, com integrações de pagamento e controle de eventos." }
     ],
-    tecnologias: ["PHP", "Laravel", "Vue.js", "JavaScript", "HTML5", "CSS3", "MySQL", "PostgreSQL", "Git", "Docker"]
+    tecnologias: ["PHP", "Laravel", "React", "JavaScript", "HTML5", "CSS3", "MySQL", "PostgreSQL", "Git", "Docker"]
   }
 ];
 
@@ -65,7 +65,7 @@ const PROJETOS = [
       "Regras automáticas de atraso, data de início e data de conclusão",
       "Atalhos de teclado, desfazer exclusão e layout adaptado ao celular"
     ],
-    tecnologias: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Fastify", "Prisma", "SQLite", "Zod", "Vitest", "Playwright"],
+    tecnologias: ["React", "TypeScript", "Tailwind CSS", "Node.js", "SQLite"],
     cores: ["#4f46e5", "#7c3aed"],
     capa: "assets/projetos/gerenciador-tarefas/1-dashboard.jpg",
     prints: [

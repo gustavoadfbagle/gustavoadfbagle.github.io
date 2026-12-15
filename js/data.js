@@ -18,7 +18,7 @@ const PERFIL = {
   email: "gustavoadfbagle@gmail.com",
   github: "https://github.com/gustavoadfbagle",
   linkedin: "https://www.linkedin.com/in/gustavoadfbagle",
-  habilidades: ["PHP", "Laravel", "MySQL / SQL", "JavaScript", "Vue.js", "HTML / CSS", "Git / GitHub", "APIs REST", "Docker", "Integrações de pagamento"],
+  habilidades: ["PHP", "Laravel", "MySQL / SQL", "JavaScript", "React", "HTML / CSS", "Git / GitHub", "APIs REST", "Docker", "Integrações de pagamento"],
   niveis:      [90,    90,        85,            70,           55,       80,           75,             85,          55,       85]
 };
 

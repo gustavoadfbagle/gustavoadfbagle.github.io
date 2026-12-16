@@ -16,6 +16,7 @@ const PERFIL = {
   ],
   local: "Brasil",
   email: "gustavoadfbagle@gmail.com",
+  whatsapp: "5532998602001",
   github: "https://github.com/gustavoadfbagle",
   linkedin: "https://www.linkedin.com/in/gustavoadfbagle",
   habilidades: ["PHP", "Laravel", "MySQL / SQL", "JavaScript", "React", "HTML / CSS", "Git / GitHub", "APIs REST", "Docker", "Integrações de pagamento"],
@@ -50,6 +51,38 @@ const EXPERIENCIAS = [
 ];
 
 const PROJETOS = [
+  {
+    id: "comandaja",
+    titulo: "ComandasJá",
+    categoria: "Web App",
+    ano: 2026,
+    resumo: "Sistema para bares e restaurantes: mesas, comandas, cozinha e caixa em um só lugar.",
+    descricao: "Sistema web de gestão para bares e restaurantes, apresentado com a marca BarFlow. Acompanha o atendimento do início ao fim: abertura da mesa, lançamento dos pedidos, preparo na cozinha e no bar, e fechamento da conta no caixa. É multiempresa: cada estabelecimento tem seus próprios dados, equipe e níveis de acesso.",
+    funcionalidades: [
+      "Painel com mesas ocupadas, total em aberto, pedidos em preparo e mapa rápido do salão",
+      "Mapa de mesas por área (salão, varanda, bar) com status livre, ocupada, reservada e em pagamento",
+      "Comandas com itens, observações e status de preparo: em preparo, pronto e entregue",
+      "Mini PDV com taxa de serviço, desconto e pagamento em cartão, PIX ou dinheiro",
+      "Catálogo de produtos com categoria, local de preparo, estoque e status",
+      "Clientes com perfil, histórico de visitas, consumo acumulado e permissão de fiado",
+      "Equipe com níveis de acesso e painel administrativo para cadastrar empresas"
+    ],
+    tecnologias: ["PHP", "Laravel", "MySQL", "Blade", "Tailwind CSS", "JavaScript"],
+    cores: ["#1f7a6d", "#2f9e8f"],
+    capa: "assets/projetos/comandaja/1-painel.jpg",
+    prints: [
+      "assets/projetos/comandaja/1-painel.jpg",
+      "assets/projetos/comandaja/2-mesas.jpg",
+      "assets/projetos/comandaja/3-comandas.jpg",
+      "assets/projetos/comandaja/4-pdv.jpg",
+      "assets/projetos/comandaja/5-produtos.jpg",
+      "assets/projetos/comandaja/6-clientes.jpg",
+      "assets/projetos/comandaja/7-celular.jpg"
+    ],
+    video: "",
+    repo: "",
+    demo: ""
+  },
   {
     id: "gerenciador-tarefas",
     titulo: "Gerenciador de Tarefas",
@@ -114,7 +147,9 @@ function preencherPerfil() {
   });
   document.querySelectorAll("[data-link]").forEach(el => {
     const k = el.dataset.link;
-    el.href = k === "email" ? "mailto:" + PERFIL.email : PERFIL[k];
+    if (k === "email") el.href = "mailto:" + PERFIL.email;
+    else if (k === "whatsapp") el.href = "https://wa.me/" + PERFIL.whatsapp + "?text=" + encodeURIComponent("Olá, Gustavo! Vi seu portfólio e gostaria de conversar.");
+    else el.href = PERFIL[k];
   });
   document.querySelectorAll("[data-iniciais]").forEach(el => {
     el.textContent = PERFIL.nome.split(" ").map(s => s[0]).slice(0, 2).join("");

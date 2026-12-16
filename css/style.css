@@ -8,7 +8,6 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 
-/* ---------- Barra lateral ---------- */
 aside{position:fixed;inset:0 auto 0 0;width:300px;background:var(--side);color:#e2e8f0;padding:36px 26px;display:flex;flex-direction:column;gap:26px;overflow-y:auto}
 .perfil{text-align:center}
 .foto{display:block;width:112px;height:112px;margin:0 auto 16px;border-radius:50%;object-fit:cover;border:4px solid var(--side2);box-shadow:0 0 0 2px #3b82f6;background:var(--side2)}
@@ -29,7 +28,6 @@ aside{position:fixed;inset:0 auto 0 0;width:300px;background:var(--side);color:#
 .sociais .linha a:hover{border-color:#64748b;color:#fff}
 .cv{display:block;text-align:center;background:#fff;color:var(--side);font-weight:600;padding:10px;border-radius:10px;font-size:.88rem}
 
-/* ---------- Conteúdo ---------- */
 main{margin-left:300px;padding:52px clamp(24px,5vw,64px) 40px;max-width:1300px}
 section{margin-bottom:64px;scroll-margin-top:30px}
 .topo{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
@@ -40,7 +38,6 @@ section{margin-bottom:64px;scroll-margin-top:30px}
 .tabs button:hover{color:var(--fg)}
 .tabs button.on{background:var(--accent);color:#fff}
 
-/* ---------- Cards de projeto ---------- */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,23,42,.1)}
@@ -62,7 +59,6 @@ section{margin-bottom:64px;scroll-margin-top:30px}
 .card .acoes button:hover{background:#1d4ed8}
 .card .acoes a:hover{border-color:var(--muted)}
 
-/* Um projeto só: card largo com a imagem ao lado */
 .grid.unico{grid-template-columns:1fr}
 .grid.unico .card{flex-direction:row}
 .grid.unico .capa{flex:1.35;min-width:0}
@@ -72,7 +68,6 @@ section{margin-bottom:64px;scroll-margin-top:30px}
 .grid.unico h3{font-size:1.4rem}
 .grid.unico .acoes{max-width:320px}
 
-/* ---------- Caixas ---------- */
 .duas{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:start}
 .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
 .box h3{font-size:1.05rem;margin-bottom:16px}
@@ -91,7 +86,6 @@ section{margin-bottom:64px;scroll-margin-top:30px}
 .barra{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
 .barra i{display:block;height:100%;background:linear-gradient(90deg,#3b82f6,#8b5cf6);border-radius:99px}
 
-/* ---------- Trajetória ---------- */
 .trajetoria{margin-top:22px}
 .exp{position:relative;padding-left:26px;border-left:2px solid var(--line);margin-left:6px}
 .exp + .exp{margin-top:28px}
@@ -119,14 +113,21 @@ section{margin-bottom:64px;scroll-margin-top:30px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{font-size:.76rem;font-weight:500;padding:4px 10px;border-radius:6px;background:#f1f5f9;color:var(--texto);border:1px solid var(--line)}
 
-/* ---------- Contato ---------- */
-.contato{background:var(--side);color:#fff;border-radius:20px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.contato{background:var(--side);color:#fff;border-radius:20px;padding:36px 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contato-texto{flex:1 1 280px}
 .contato h2{font-size:1.6rem;line-height:1.25}
-.contato p{color:#94a3b8;font-size:.95rem;margin-top:4px}
-.contato a{background:var(--accent);padding:12px 24px;border-radius:12px;font-weight:600}
+.contato p{color:#94a3b8;font-size:.95rem;margin-top:6px;max-width:44ch}
+.contato-opcoes{display:flex;gap:12px;flex-wrap:wrap}
+.opcao{display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border-radius:14px;transition:transform .2s,filter .2s;min-width:220px}
+.opcao:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.opcao svg{width:26px;height:26px;flex:none}
+.opcao span{display:flex;flex-direction:column;line-height:1.25}
+.opcao strong{font-size:.95rem}
+.opcao small{font-size:.78rem;opacity:.85;margin-top:2px}
+.opcao.whats{background:#25d366;color:#05361a}
+.opcao.email{background:var(--accent);color:#fff}
 footer{color:var(--muted);font-size:.85rem;text-align:center;padding-top:20px}
 
-/* ---------- Tablet ---------- */
 @media(max-width:1100px){
   .grid.unico .card{flex-direction:column}
   .grid.unico .capa img{min-height:0;height:auto}
@@ -134,7 +135,6 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-top:20px}
   .duas{grid-template-columns:1fr}
 }
 
-/* ---------- Celular ---------- */
 @media(max-width:900px){
   body{font-size:15px}
   aside{position:static;width:auto;padding:22px 18px 18px;gap:16px}
@@ -177,7 +177,8 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-top:20px}
 
   .contato{padding:26px 22px;border-radius:16px}
   .contato h2{font-size:1.3rem}
-  .contato a{width:100%;text-align:center}
+  .contato-opcoes{width:100%;flex-direction:column}
+  .opcao{min-width:0;width:100%}
 }
 @media(max-width:380px){
   .sociais{flex-direction:column}
